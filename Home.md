@@ -20,3 +20,28 @@ https://discord.com/developers/applications
 
 ![image](https://user-images.githubusercontent.com/31096540/164184425-d934a459-815c-4b6f-b43a-e19a19e0e895.png)
 
+6. How to create tokens using discord APIs. Refer to the below documents for more details.
+
+https://discord.com/developers/docs/topics/oauth2
+
+7. How to create Oauth2 tokens using postman.
+
+Copy client secret and client id from discord Oauth2 app.
+
+![image](https://user-images.githubusercontent.com/31096540/164185981-e19686ea-1359-4c05-8787-ec47cdd5f01d.png)
+
+Here is the input to create a token from the postman page.
+
+![image](https://user-images.githubusercontent.com/31096540/164187151-b48cf5dd-bba1-4b0c-9be1-df395aa0493e.png)
+
+This will redirect to authorize page like below, if not then there must be a problem in the callback URL or in the scope.
+
+![image](https://user-images.githubusercontent.com/31096540/164187401-bb0787bf-727a-45a0-935d-75adbc7005a7.png)
+
+
+8. Use this Bearer token to get user details in our application using the below post request <baseapi url>/api/v1/logingwithdiscord
+
+![image](https://user-images.githubusercontent.com/31096540/164187792-4e9ad9fd-4014-46cc-9326-fb92d79c4b78.png)
+
+9. Base API will return the login with token detail if it is able to get user email and other details. 
+
