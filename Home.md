@@ -45,3 +45,12 @@ This will redirect to authorize page like below, if not then there must be a pro
 
 9. Base API will return the login with token detail if it is able to get user email and other details. 
 
+10. If the user submits with an invalid token then they will get the below responses.
+
+![image](https://user-images.githubusercontent.com/31096540/164188951-33fd2985-f667-4605-95df-e7d11ab5c083.png)
+
+11. If the correct discord token is sent then they will get the below responses.
+
+![image](https://user-images.githubusercontent.com/31096540/164189525-2c9155cd-60c4-4c13-aee5-b3fd6214586b.png)
+
+
