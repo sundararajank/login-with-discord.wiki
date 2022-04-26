@@ -42,3 +42,107 @@
 }
 
 ```
+
+5. To send documents to WhatsApp, follow the below play load.
+
+```json
+{
+   "appid":"<app-id>",
+   "deliverychannel":"whatsapp",
+   "message":{
+      "template":"1076812082678169",
+      "parameters":{
+         "variable1":"Name Variable",
+         "document":{
+            "link":"<publicly accessible document url>",
+            "filename":"<file name>"
+         }
+      }
+   },
+   "destination":[
+      {
+         "waid":[
+            "919XXXXXXXXX"
+         ]
+      }
+   ]
+}
+```
+
+6. To send an image.
+
+```json
+{
+   "appid":"<app-id>",
+   "deliverychannel":"whatsapp",
+   "message":{
+      "template":"1076812082678169",
+      "parameters":{
+         "variable1":"Name Variable",
+         "image":{
+            "link":"<publicly accessible document url>",
+            "filename":"<file name>"
+         }
+      }
+   },
+   "destination":[
+      {
+         "waid":[
+            "919XXXXXXXXX"
+         ]
+      }
+   ]
+}
+```
+
+7. To send a video
+
+```json
+{
+   "appid":"<app-id>",
+   "deliverychannel":"whatsapp",
+   "message":{
+      "template":"313483239706552",
+      "parameters":{
+         "variable1":"Sathish",
+         "video":{
+            "link":"http://techslides.com/demos/sample-videos/small.mp4",
+            "filename":"Introduction"
+         }
+      }
+   },
+   "destination":[
+      {
+         "waid":[
+            "9XXXXXXXXX"
+         ]
+      }
+   ]
+}
+```
+
+8. To Send a session message. To use this session message, the User has to trigger the **Hi** message to the default business phone number shared by the vendor.
+
+```json
+{
+   "appid":"<app-id>",
+   "deliverychannel":"whatsapp",
+   "channels":{
+      "OTT-Messaging":{
+         "wa":{
+            "type":"text",
+            "text":{
+               "body":"This is a whatsapp message"
+            }
+         }
+      }
+   },
+   "destination":[
+      {
+         "waid":[
+            "9XXXXXXXXXXX"
+         ]
+      }
+   ]
+}
+```
