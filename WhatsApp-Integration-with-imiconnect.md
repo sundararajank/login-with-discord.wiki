@@ -1,6 +1,8 @@
 1. Get the application service key from the https://textlocal-india.imiconnect.io/login
 
 2. Add body parameters to send a one-way message to the target user.
+URL:  https://api.imiconnect.io/resources/v1/messaging
+Request Type: POST
 
 ```json
 {
